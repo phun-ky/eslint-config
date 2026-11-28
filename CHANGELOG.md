@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.0.3](https://github.com/phun-ky/eslint-config/compare/3.0.2...3.0.3) (2026-11-28)
+
+### Tasks
+
+* 🤖 bump the minor-and-patch group with 3 updates ([7dc6b55](https://github.com/phun-ky/eslint-config/commit/7dc6b55f0d98caf5f345f6c49ebeedffb931019a))
+
+### Documentation
+
+* ✏️ document the Prettier settings the config expects ([285840a](https://github.com/phun-ky/eslint-config/commit/285840ac85919a23ebf6a5d13dacdfd28cae3867))
+
+### Bug
+
+* 🐛 Move to minimatch 11 (GHSA-g3hv-75wg-m249) ([f6487ec](https://github.com/phun-ky/eslint-config/commit/f6487eca2be88e83eab1e6c440cbecbda7609f84)), closes [#114](https://github.com/phun-ky/eslint-config/issues/114)
+
 ## [3.0.2](https://github.com/phun-ky/eslint-config/compare/3.0.1...3.0.2) (2026-11-27)
 
 ### Tasks
