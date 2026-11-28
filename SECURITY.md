@@ -134,11 +134,8 @@ repository yet, and can't be exploited through it, is listed here, recorded as
 an [OpenVEX](https://openvex.dev/) statement in
 [`vex.openvex.json`](vex.openvex.json), and removed as soon as a fix is
 reachable. Dependency review and the release audit fail only on high and
-critical findings, so a moderate exception needs no entry there:
-
-| Advisory                                                                            | Package          | Why it is accepted                                                                                                                                                                                                                                                               | Remove when                                                                                                          |
-| ----------------------------------------------------------------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249) (moderate) | `minimatch` 10.x | A denial of service through crafted glob patterns. It reaches you through `typescript-eslint`, whose latest release (8.72.2) still requires `minimatch ^10.2.2`. ESLint and the plugins match only glob patterns written in configuration, not text from the files being linted. | `typescript-eslint` allows `minimatch` 11.0.1 or later ([#114](https://github.com/phun-ky/eslint-config/issues/114)) |
+critical findings, so a moderate exception needs no entry there. There are no
+accepted exceptions at the moment.
 
 ## Code Scanning
 

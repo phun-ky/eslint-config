@@ -112,7 +112,7 @@
   "delivery_unsigned_status": "Met",
   "delivery_unsigned_justification": "No hashes are fetched over HTTP; npm verifies package integrity from the registry metadata over HTTPS.",
   "vulnerabilities_fixed_60_days_status": "Met",
-  "vulnerabilities_fixed_60_days_justification": "One moderate advisory reaches consumers through typescript-eslint: GHSA-g3hv-75wg-m249 in minimatch, public since 2026-10-30. It can't be fixed from this repository until typescript-eslint allows minimatch 11; it is an accepted exception, tracked with its 60-day date (2026-12-29) in https://github.com/phun-ky/eslint-config/issues/114. No other medium or higher vulnerability is known: https://github.com/phun-ky/eslint-config/blob/main/SECURITY.md#dependencies",
+  "vulnerabilities_fixed_60_days_justification": "No medium or higher vulnerability is known in the package or its dependencies; the last one, GHSA-g3hv-75wg-m249 in minimatch (public since 2026-10-30), was fixed within 60 days in https://github.com/phun-ky/eslint-config/issues/114. Policy: https://github.com/phun-ky/eslint-config/blob/main/SECURITY.md#dependencies",
   "vulnerabilities_critical_fixed_status": "Met",
   "vulnerabilities_critical_fixed_justification": "No critical vulnerability has been found in the published package or its dependencies.",
   "no_leaked_credentials_status": "Met",

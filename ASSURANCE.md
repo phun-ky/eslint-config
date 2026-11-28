@@ -59,13 +59,12 @@ runtime dependencies, and a release pipeline.
 
 ## Common weaknesses countered
 
-| Weakness                                           | Status                                                                                                                             |
-| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| CWE-94 code injection                              | No dynamic code in the package                                                                                                     |
-| CWE-829 inclusion from an untrusted control sphere | Declared runtime dependencies chosen by policy, provenance on releases, Actions pinned to SHAs                                     |
-| CWE-494 download of code without integrity check   | npm verifies integrity hashes; releases carry signed provenance                                                                    |
-| CWE-1395 dependency on a vulnerable component      | Dependency review and the release audit gate block high and critical advisories; the one moderate exception is recorded below      |
-| CWE-400 uncontrolled resource consumption          | The minimatch advisory needs crafted glob patterns, which come only from configuration; see [`vex.openvex.json`](vex.openvex.json) |
+| Weakness                                           | Status                                                                                                                          |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| CWE-94 code injection                              | No dynamic code in the package                                                                                                  |
+| CWE-829 inclusion from an untrusted control sphere | Declared runtime dependencies chosen by policy, provenance on releases, Actions pinned to SHAs                                  |
+| CWE-494 download of code without integrity check   | npm verifies integrity hashes; releases carry signed provenance                                                                 |
+| CWE-1395 dependency on a vulnerable component      | Dependency review and the release audit gate block high and critical advisories; exceptions are recorded in the security policy |
 
 ## Known gaps
 
@@ -73,9 +72,6 @@ runtime dependencies, and a release pipeline.
   track its dependencies, but not sandbox them.
 - **Untrusted projects:** linting one runs its JavaScript configuration files,
   through ESLint and Prettier.
-- **A moderate advisory in a dependency:** GHSA-g3hv-75wg-m249 in `minimatch`
-  reaches users through `typescript-eslint` until it allows a fixed version
-  ([#114](https://github.com/phun-ky/eslint-config/issues/114)).
 - **One maintainer:** pull requests by the maintainer get no second review, and
   access to the repository and the package rests on one person; see
   [governance](GOVERNANCE.md#continuity).

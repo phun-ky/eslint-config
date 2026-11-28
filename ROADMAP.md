@@ -19,9 +19,6 @@ every release again on Node 24 before it is published. From here:
   rule that fails a lint run, waits for the next major. The current major is
   supported as a whole and the previous one gets high and critical security
   fixes for 6 months; see the [security policy](SECURITY.md#supported-versions).
-- **The minimatch advisory** reaching consumers through typescript-eslint is
-  removed as soon as typescript-eslint allows a fixed version
-  ([#114](https://github.com/phun-ky/eslint-config/issues/114)).
 
 ### Project health
 
