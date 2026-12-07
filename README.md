@@ -19,6 +19,7 @@
 
 - [eslint-config-phun-ky](#eslint-config-phun-ky)
   - [Install](#install)
+    - [npm audit and katex](#npm-audit-and-katex)
   - [Usage](#usage)
     - [Files](#files)
       - [Tests](#tests)
@@ -38,6 +39,30 @@ npm i -D eslint eslint-config-phun-ky
 
 Requires Node.js ^22.13.0 or >=24, ESLint 10 and
 [flat config](https://eslint.org/docs/latest/use/configure/configuration-files).
+
+### npm audit and katex
+
+`npm audit` reports
+[GHSA-238p-pmpm-9mq7](https://github.com/advisories/GHSA-238p-pmpm-9mq7) in
+`katex`, which comes in through `@eslint/markdown` and
+`micromark-extension-math`. ESLint never calls the vulnerable code, and the
+upstream fix is pending in
+[micromark-extension-math#14](https://github.com/micromark/micromark-extension-math/pull/14)
+and [eslint/markdown#753](https://github.com/eslint/markdown/issues/753). For a
+clean audit until then, add this to your `package.json`:
+
+```json
+{
+  "overrides": {
+    "micromark-extension-math": {
+      "katex": "^0.18.2"
+    }
+  }
+}
+```
+
+The override applies only to the `katex` under `micromark-extension-math`, so it
+doesn't change any `katex` you use to render math yourself.
 
 ## Usage
 
